@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A.S Construction · Architect-led homes in Coimbatore (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ea;--bg2:#ece6da;--ink:#16130f;--mute:#6b645a;--line:#d9d1c2;--gold:#a8803f;--card:#fffdf8;--dark:#0f0e0c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e0c;--bg2:#171512;--ink:#f1ece2;--mute:#a39b8d;--line:#2d2922;--gold:#c9a15c;--card:#1b1814;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0e0c;--bg2:#171512;--ink:#f1ece2;--mute:#a39b8d;--line:#2d2922;--gold:#c9a15c;--card:#1b1814;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Fraunces,serif;font-size:22px;letter-spacing:.04em}.logo b{color:var(--gold);font-weight:600}
+.links{display:flex;gap:28px;font-size:14px;color:var(--mute)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--gold);background:var(--gold);color:#17120a;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--gold)}
+.btn.ghost{background:transparent;color:inherit;border-color:var(--line)}
+.hero{position:relative;background:radial-gradient(1200px 600px at 75% 20%,#2a2116 0,#0f0e0c 60%);color:#f1ece2;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:86vh;padding-top:70px;padding-bottom:70px}
+.hero h1{font-size:clamp(40px,6vw,76px);margin:18px 0 22px}.hero h1 em{color:#c9a15c;font-style:italic}
+.hero p{color:#b9b0a0;max-width:520px;font-size:18px}
+.cta{display:flex;gap:14px;margin:34px 0;flex-wrap:wrap}.hero .btn.ghost{border-color:#4a4236}
+.stats{display:flex;gap:36px;flex-wrap:wrap;border-top:1px solid #2d2922;padding-top:24px}
+.stats b{display:block;font:400 34px Fraunces,serif;color:#c9a15c}.stats span{font-size:13px;color:#a39b8d}
+.art{width:100%;height:auto;filter:drop-shadow(0 40px 60px rgba(0,0,0,.5))}
+section{padding:110px 0}
+.head{max-width:640px;margin-bottom:52px}.head h2{font-size:clamp(32px,4.2vw,52px);margin-top:12px}.head p{color:var(--mute);margin-top:14px}
+.trust{padding:28px 0;border-bottom:1px solid var(--line)}.trust .wrap{display:flex;gap:34px;justify-content:space-between;flex-wrap:wrap;font-size:13px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.card .n{font:400 14px Fraunces,serif;color:var(--gold)}.card h3{font-size:24px;margin:14px 0 8px}.card p{color:var(--mute);font-size:15px}
+.proj{padding:0;overflow:hidden}.thumb{height:210px;display:flex;align-items:flex-end;padding:16px;color:#f1ece2;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.proj .body{padding:22px 26px 26px}.meta{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.alt{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.step{padding:30px 24px 10px 0;position:relative}.step:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.step small{color:var(--gold);font-weight:600;letter-spacing:.14em}.step h3{font-size:22px;margin:8px 0}.step p{color:var(--mute);font-size:14px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px}
+.tiers{display:flex;gap:8px;margin:18px 0 26px;flex-wrap:wrap}.tier{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer;font:500 14px Inter}
+.tier.on{background:var(--gold);color:#17120a;border-color:var(--gold)}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.price{font:400 clamp(38px,5vw,56px) Fraunces,serif;color:var(--gold);margin:8px 0}
+.row{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:10px 0;border-bottom:1px dashed var(--line)}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 16px}.bar i{display:block;height:100%;background:var(--gold);border-radius:9px}
+.phone{display:flex;justify-content:space-between;font-size:14px}
+.quote{font:italic 400 22px/1.5 Fraunces,serif}.who{margin-top:16px;font-size:13px;color:var(--mute)}
+details{border-bottom:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font:400 20px Fraunces,serif;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--gold)}details[open] summary:after{content:"–"}details p{color:var(--mute);margin-top:10px;max-width:680px}
+.contact{background:var(--dark);color:#f1ece2}.contact .head p{color:#a39b8d}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
+input,select{padding:15px 18px;border-radius:14px;border:1px solid #3a3429;background:#171512;color:#f1ece2;font:inherit}
+form .full{grid-column:1/-1}
+footer{padding:36px 0;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#052e16;border-radius:999px;padding:13px 20px;font-weight:600;font-size:14px;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.rv{opacity:0;transform:translateY(24px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero .wrap,.calc{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr}.links{display:none}.step{padding-bottom:22px}section{padding:76px 0}form{grid-template-columns:1fr}.hero .wrap{min-height:auto}}
+@media(prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">A.S <b>CONSTRUCTION</b></a>
+<div class="links"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#estimate">Estimate</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="#contact">Book a consultation</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div><span class="eyebrow">Architect-led home builders · Coimbatore</span>
+<h1>Homes designed to be <em>lived in</em>, built to last generations.</h1>
+<p>One accountable team from design to handover. Transparent pricing, milestone payments and a live progress app, so you always know where your home stands.</p>
+<div class="cta"><a class="btn" href="#estimate">Get an instant estimate</a><a class="btn ghost" href="#projects">View our homes</a></div>
+<div class="stats"><div><b>150+</b><span>Homes delivered</span></div><div><b>12 yrs</b><span>Of craftsmanship</span></div><div><b>10 yr</b><span>Structural warranty</span></div></div></div>
+<svg class="art" viewBox="0 0 520 480" aria-label="Modern villa illustration" role="img">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2e1d"/><stop offset="1" stop-color="#1b1610"/></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4d9a0"/><stop offset="1" stop-color="#c9a15c"/></linearGradient></defs>
+<rect x="0" y="420" width="520" height="2" fill="#4a4236"/>
+<rect x="60" y="250" width="250" height="170" fill="url(#g1)" stroke="#4a4236"/>
+<rect x="230" y="130" width="230" height="290" fill="#241d14" stroke="#4a4236"/>
+<rect x="40" y="236" width="290" height="14" fill="#c9a15c"/><rect x="210" y="116" width="270" height="14" fill="#c9a15c"/>
+<rect x="260" y="160" width="80" height="110" fill="url(#gl)" opacity=".9"/><rect x="360" y="160" width="70" height="110" fill="url(#gl)" opacity=".55"/>
+<rect x="90" y="280" width="110" height="90" fill="url(#gl)" opacity=".8"/><rect x="380" y="300" width="50" height="120" fill="#100d09" stroke="#c9a15c"/>
+<path d="M60 420 V300 M310 420 V250" stroke="#4a4236"/><circle cx="440" cy="70" r="26" fill="#c9a15c" opacity=".25"/></svg>
+</div></header>
+
+<div class="trust"><div class="wrap"><span>RERA compliant</span><span>DTCP / CMDA approvals handled</span><span>Structural engineers in-house</span><span>ISI-grade materials</span><span>Google rating 4.9 ★</span></div></div>
+
+<section id="services"><div class="wrap"><div class="head rv"><span class="eyebrow">What we do</span><h2>One team. Design, build, finish.</h2><p>No hand-offs between architect, contractor and interior vendor. One contract, one point of contact.</p></div>
+<div class="grid3">
+<div class="card rv"><span class="n">01</span><h3>Architecture &amp; design</h3><p>Vastu-aware plans, 3D elevations and walk-throughs before a single brick is laid.</p></div>
+<div class="card rv"><span class="n">02</span><h3>Turnkey construction</h3><p>Villas, duplexes and independent homes with fixed timelines and milestone-linked payments.</p></div>
+<div class="card rv"><span class="n">03</span><h3>Interiors &amp; landscape</h3><p>Modular kitchens, wardrobes, lighting and gardens, designed alongside the structure.</p></div></div></div></section>
+
+<section class="alt" id="projects"><div class="wrap"><div class="head rv"><span class="eyebrow">Selected work</span><h2>Every project, with the numbers.</h2><p>Location, built-up area and delivery time on every home, so you can judge us by facts.</p></div>
+<div class="grid3">
+<div class="card proj rv"><div class="thumb" style="background:linear-gradient(135deg,#3a2e1d,#a8803f)">Contemporary villa</div><div class="body"><h3>Race Course Residence</h3><div class="meta"><span>4,200 sq ft</span><span>G+1</span><span>11 months</span></div></div></div>
+<div class="card proj rv"><div class="thumb" style="background:linear-gradient(135deg,#1f2a2a,#6f8a80)">Courtyard home</div><div class="body"><h3>Saibaba Colony Courtyard</h3><div class="meta"><span>3,100 sq ft</span><span>G+1</span><span>9 months</span></div></div></div>
+<div class="card proj rv"><div class="thumb" style="background:linear-gradient(135deg,#2b2320,#9a6b4f)">Tropical modern</div><div class="body"><h3>Vadavalli Tropical House</h3><div class="meta"><span>2,650 sq ft</span><span>G+1</span><span>8 months</span></div></div></div></div></div></section>
+
+<section id="process"><div class="wrap"><div class="head rv"><span class="eyebrow">How it works</span><h2>Four stages. Zero guesswork.</h2></div>
+<div class="steps rv">
+<div class="step"><small>01</small><h3>Consult</h3><p>Site visit, requirements and a written estimate with material specs.</p></div>
+<div class="step"><small>02</small><h3>Design</h3><p>Plans, 3D views, structural drawings and statutory approvals.</p></div>
+<div class="step"><small>03</small><h3>Build</h3><p>In-house crews, daily photo updates and stage-wise quality checks.</p></div>
+<div class="step"><small>04</small><h3>Handover</h3><p>Final inspection, keys, warranty documents and post-handover support.</p></div></div></div></section>
+
+<section class="alt" id="estimate"><div class="wrap"><div class="head rv"><span class="eyebrow">Plan your budget</span><h2>Estimate your home in seconds.</h2><p>Illustrative rates for this concept. Final pricing depends on design, site and specification.</p></div>
+<div class="calc rv">
+<div class="panel"><b>Finish level</b><div class="tiers" id="tiers"><button class="tier on" data-r="2200">Essential</button><button class="tier" data-r="2650">Signature</button><button class="tier" data-r="3300">Luxury</button></div>
+<label for="sf"><b>Built-up area:</b> <span id="sfv">2,400</span> sq ft</label><input id="sf" type="range" min="1200" max="6000" step="100" value="2400">
+<p style="color:var(--mute);font-size:13px;margin-top:18px">Excludes compound wall, sump, lift and approval fees.</p></div>
+<div class="panel"><span class="eyebrow">Estimated construction cost</span><div class="price" id="out">₹0</div>
+<div class="row"><span>Rate per sq ft</span><span id="rate"></span></div><div class="row"><span>Typical timeline</span><span id="tl"></span></div><div class="row"><span>Payments</span><span>Milestone-linked</span></div>
+<a class="btn" style="margin-top:22px" href="#contact">Get a detailed quote</a></div></div>
+
+<div class="panel rv" style="margin-top:30px;display:grid;gap:6px;max-width:560px"><span class="eyebrow">Live progress app</span><h3 style="font-size:26px;margin:6px 0 10px">Your site, in your pocket</h3>
+<div class="phone"><span>Foundation</span><span>100%</span></div><div class="bar"><i style="width:100%"></i></div>
+<div class="phone"><span>Roof slab</span><span>72%</span></div><div class="bar"><i style="width:72%"></i></div>
+<div class="phone"><span>Masonry</span><span>25%</span></div><div class="bar"><i style="width:25%"></i></div>
+<p style="color:var(--mute);font-size:14px">Daily photos, milestone approvals and payment schedule in one place.</p></div></div></section>
+
+<section><div class="wrap"><div class="head rv"><span class="eyebrow">Client stories</span><h2>Trust, earned on site.</h2></div>
+<div class="grid3">
+<div class="card rv"><p class="quote">“We watched our house grow from daily photos while abroad. No surprises at handover.”</p><div class="who">Client name · Saibaba Colony</div></div>
+<div class="card rv"><p class="quote">“Pricing was exactly what we were quoted, and the finish exceeded the renders.”</p><div class="who">Client name · Race Course</div></div>
+<div class="card rv"><p class="quote">“One team for design, build and interiors made everything simple.”</p><div class="who">Client name · Vadavalli</div></div></div></div></section>
+
+<section class="alt" id="faq"><div class="wrap"><div class="head rv"><span class="eyebrow">Questions</span><h2>Good to know.</h2></div>
+<div class="rv" style="max-width:820px"><details><summary>How long does a home take to build?</summary><p>Most independent homes take 8 to 12 months depending on size and complexity, with the timeline written into your agreement.</p></details>
+<details><summary>Do you handle plan approvals?</summary><p>Yes. We manage DTCP or corporation approvals, soil testing and all statutory paperwork.</p></details>
+<details><summary>Can NRIs build with you remotely?</summary><p>Yes. Video consultations, e-signed agreements and a daily progress app keep you in control from anywhere.</p></details>
+<details><summary>What warranty do you offer?</summary><p>A structural warranty plus post-handover support. Replace with your actual terms.</p></details></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="head"><span class="eyebrow">Start here</span><h2>Let’s plan your home.</h2><p>Share a few details and an architect will call you within one working day.</p></div>
+<div id="fm" style="max-width:760px"><form onsubmit="event.preventDefault();document.getElementById('fm').innerHTML='<h3 style=&quot;font-size:30px&quot;>Thank you. We’ll be in touch shortly.</h3>'">
+<input required placeholder="Full name" aria-label="Full name"><input required type="tel" placeholder="Mobile number" aria-label="Mobile number">
+<input type="email" placeholder="Email" aria-label="Email"><select aria-label="Plot status"><option>I own a plot</option><option>Looking for a plot</option><option>Renovation</option></select>
+<input class="full" placeholder="Plot location (e.g. Saravanampatti)" aria-label="Plot location"><button class="btn full" style="justify-content:center">Request a call back</button></form></div></div></section>
+
+<footer><div class="wrap"><span>© 2026 A.S Construction · Coimbatore</span><span>Design concept · placeholder figures and content</span></div></footer>
+<a class="wa" href="https://wa.me/918675123597?text=Hi%20A.S%20Construction%2C%20I%E2%80%99d%20like%20to%20discuss%20building%20a%20home." target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+var sf=document.getElementById('sf'),out=document.getElementById('out'),rate=2200,tl=document.getElementById('tl');
+function fmt(n){return n.toLocaleString('en-IN')}
+function calc(){var a=+sf.value,t=a*rate;document.getElementById('sfv').textContent=fmt(a);
+out.textContent='₹'+(t>=1e7?(t/1e7).toFixed(2)+' Cr':(t/1e5).toFixed(1)+' L');
+document.getElementById('rate').textContent='₹'+fmt(rate);tl.textContent=(a<2000?'8':a<4000?'10':'12')+' to '+(a<2000?'9':a<4000?'12':'14')+' months'}
+document.getElementById('tiers').addEventListener('click',function(e){var b=e.target.closest('.tier');if(!b)return;
+document.querySelectorAll('.tier').forEach(function(x){x.classList.remove('on')});b.classList.add('on');rate=+b.dataset.r;calc()});
+sf.addEventListener('input',calc);calc();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
